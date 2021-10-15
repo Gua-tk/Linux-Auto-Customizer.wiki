@@ -56,7 +56,8 @@ For a non-changelog commit that only has extended description use:
 ```
 git commit -am "
 Message in commit that do not have a tag because we do not want to include them in the changelog
-"`
+"
+```
 
 Notice how the first line is blank in order to not include it in the changelog because it does not have a tag.
 
