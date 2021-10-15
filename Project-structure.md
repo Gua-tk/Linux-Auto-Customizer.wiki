@@ -93,9 +93,31 @@ With a little more tweaking we could integrate this line in a CI to generate the
 echo -e "CHANGES IN ACTUALVERSION: \n $(git log --color --decorate --oneline --pretty=format:"%C(auto) %d %s" 'PREVIOUSVERSION'...'ACTUALVERSION' --grep="CHANGED: " --grep="ADDED: " --grep="UPDATED: " --grep="FIXED: " --grep="REMOVED: ")\n$(cat CHANGELOG.md)" > CHANGELOG.md 
 ```
 
+We obtain a text similar to this:
+```
+d282d22  (HEAD -> master, origin/master, origin/HEAD) ADDED: Dependencies of zoom and meld, (in the end i had to recompile lib gtk source view 3 in order to make meld work) (AleixMT)
+cd32379  UPDATED: A table of contents have been added to README.md (Axlfc)
+43fefc3  UPDATED: gitk new dependency (unifont) (Axlfc)
+5111b0d  UPDATED: Prettifying README.md Updating Tux image (Axlfc)
+85bff3d  UPDATED: Dependency of meld libgtkviewsource (AleixMT)
+8952f7d  ADDED: gitk to the iochem wrapper (AleixMT)
+88cf80c  CHANGED: Added autostart behaviour to copyq and guake (AleixMT)
+49dd754  FIXED: Missing packagename property in nemo feature, also removed wikit and npm from iochem wrapper (AleixMT)
+283d273  UPDATED: Dependencies of virtualbox. added fix broken before usages of package managers (AleixMT)
+e40bfe3  FIXED: Bug in clonerepository installation type. There was an rm missing for avoiding collisions (AleixMT)
+```
+
+
 ## Semmantic versioning
 
-We do use semmantic versioning as defined in [here](https://semver.org/)
+We do use semmantic versioning as defined in [here](https://semver.org/). 
+
+Given a version number MAJOR.MINOR.PATCH, increment the:
+
+MAJOR version when you make incompatible API changes,
+MINOR version when you add functionality in a backwards compatible manner, and
+PATCH version when you make backwards compatible bug fixes.
+Additional labels for pre-release and build metadata are available as extensions to the MAJOR.MINOR.PATCH format.
 
 
 
