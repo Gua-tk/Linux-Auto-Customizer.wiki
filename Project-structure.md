@@ -1,5 +1,39 @@
 # Git
-Git is the version system used to maintain the programming part of this project. Some git specific guidelines of use have been adopted due to the increasing complexity of the code.
+Git is the version system used to maintain the programming part of this project. Some git specific guidelines have been adopted regarding the special meaning of some branches in relation with the information and merging state they are in. These guidelines will provide a more secure way of collaborating to the repository and to keep a more structured history of the version in this project.
+
+## Branching
+
+The way in which the branching is performed is the one described in the famous [post](https://nvie.com/posts/a-successful-git-branching-model/). This branching model is called *git-flow*. 
+
+Here you can see the commit diagram of a repository following this branching scheme: ![git flow branching schema](https://nvie.com/img/git-model@2x.png)
+
+### Branch meanings and usage  
+
+We permanently have the `develop` branch and the `master` branch. These are the main two branches. 
+
+###### `develop`
+`develop` is like the `master` branch for the developers contributing in the project. It means that every commit in the `develop` branch means a major change in the development state. These have to be whole features, whole fixes, whole updates etc. Commits in this branch always come from merges of finished features into the `develop` branch. 
+
+###### `master`
+`master` is the main branch of the repository and because of that is the branch that is shown when you feshly clone the repository. Because of that has to be a clean and functional state of the code. 
+
+Every commit in the master is equivalent to a version. In the develop branch we can fork from master and can merge into master. Master is never merged against other branches (`git pull origin master` will never occur while in other branches).  
+  
+###### Feature branches 
+Feature branches are branches used by developers to add new features to the code. They only fork from develop and only merge into develop.
+  
+As explained, feature branches may have sub-branches, specially used when more that one developer is working in the same feature at the same time as another developer. 
+
+For each feature we will have a single main branch for that specific feature with a representative name (e.g. jetbrains_products_update) and any number of `feature` sub-branches coming from that feature branch and following an extension of the naming schema applied to the branch (e.g. jetbrains_products_update_links).
+
+###### Release branches.
+We also have the release branches, one for each version in `master`. This branch forks from `develop` and merges back into `master`. It will also be merged back into `develop` in order to obtain the changes. This branch is used to do the final changes in the `develop` code before publishing it. This could be fixing minor bugs and adding metadata into the code for the release (such as version number). In our case for example we would autogenerate the documentation of `FEATURES.md` in this step.
+
+Then, this is merged into the `master` to create a new release of the software. Also is merged back into `develop` to have the new fixes.
+  
+###### Hotfix branch
+Finally we have the hotfixes branch, which is a branch that forks from `master` and merges into `develop` and `master`. It is a branch used to urgently fix bugs in a current release of the software that cannot wait to go through the `develop` branch with the usual process to be fixed. Then it is merged back into `develop` *if and only if* there is no release branch, otherwise, it is merged into the current release to fix the bug. Then after the release is merged into `master`, is also merged into `develop`, so `develop` branch has also the bugfix.
+
 
 ## Tagging
 
@@ -60,17 +94,18 @@ Message in commit that do not have a tag because we do not want to include them 
 ```
 
 Notice how the first line is blank in order to not include it in the changelog because it does not have a tag.
-
-For each commit:
-- [ ] Commit often. 
-- [ ] Commit following these rules. 
-- [ ] In case of doubt reread these guidelines. 
-- [ ] If you did not, you can ammend your commits locally by using `git commit --ammend -am "FORMAT"`. This can not be done when the commit has already been pushed to the server. 
-- [ ] **Check the format of the commit message before pushing**
-- [ ] Each commit has to be simple and reflect its title. Is preferable doing many ADDED commits than one single FINISHED.
-- [ ] Do not repeat the commit message. If you have nothing to say is preferrable that you upload an empty commit or a non-changelog commit as defined above.
+TODO for each commit:
+- [ ] Commit often: keep "small" commits with localized changes: Each commit has to be simple and reflect its title. Is preferable doing many ADDED commits than one single FINISHED. Version history is the major purpose of git.
 - [ ] Each commit needs a limited scope. Try to keep the number of modified files to the minimum for each commit. Changes withing a commit have to be related to each other. If unrelated changes have to be performed, commit your changes and put these unrelated changes in a new commit.
+- [ ] Do not repeat the commit message. If you have nothing to say is preferrable that you upload an empty commit or a non-changelog commit as defined above.
 - [ ] Keep lines of commit messages under 120 characters. 
+- [ ] Commit following these rules. 
+- [ ] If you did not fully understand them for your specific case, reread this guide. 
+- [ ] Do not keep work in your local machine, always keep work in sync with the server.
+- [ ] Push only if you are 100 % sure of your changes specially regarding merging state. You are free of adding all the text files you need and doing experimental changes in feature branches.
+- [ ] You can ammend your commits **locally** by using `git commit --ammend -am "NEW_COMMIT_MESSAGE"`. This **can not be done** when the commit has already been pushed to the server. 
+- [ ] *If nonetheless you did push trash I have something against you and I hate you.*
+
 
 ## CHANGELOG.md generation
 
