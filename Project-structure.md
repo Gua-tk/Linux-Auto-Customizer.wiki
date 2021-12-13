@@ -7,7 +7,7 @@ The way in which the branching is performed is the one described in the famous [
 
 Here you can see the commit diagram of a repository following this branching scheme: ![git flow branching schema](https://nvie.com/img/git-model@2x.png)
 
-### Branch meanings and usage  
+#### Branch meanings and usage  
 
 We permanently have the `develop` branch and the `master` branch. These are the main two branches. 
 
@@ -33,6 +33,20 @@ Then, this is merged into the `master` to create a new release of the software. 
   
 ###### Hotfix branch
 Finally we have the hotfixes branch, which is a branch that forks from `master` and merges into `develop` and `master`. It is a branch used to urgently fix bugs in a current release of the software that cannot wait to go through the `develop` branch with the usual process to be fixed. Then it is merged back into `develop` *if and only if* there is no release branch, otherwise, it is merged into the current release to fix the bug. Then after the release is merged into `master`, is also merged into `develop`, so `develop` branch has also the bugfix.
+
+#### Commands and implications
+Every feature branch and release branch that has been fully merged into `develop` has to be deleted; Of course, deletion will be only allowed by git when the branch is fully merged and also we are not currently in the branch that we want to delete:
+```
+git branch -d FEATURE_BRANCH_NAME  # To delete the local branch
+git push --delete FEATURE_BRANCH_NAME  # To delete the remote branch
+```
+
+You may end having gitk (or similar) still showing the remote branches but with
+```
+git fetch --prune  
+```
+we will update gitk or other views regarding existence of the branches or not. 
+
 
 
 ## Tagging
