@@ -1,0 +1,1 @@
+Here we will find a deep explanation of the specification of the features that are installed by the customizer, specially the ones that contain a special design.
