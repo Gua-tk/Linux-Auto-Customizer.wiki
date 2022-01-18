@@ -1,7 +1,7 @@
 # TOC
 * [Home][Home]
-* [Getting Started][GettingStarted]
 * [Glossary][Glossary]
+* [Getting Started][GettingStarted]
 * [Project Structure][ProjectStructure]
 * [Usage][Usage]
   - [Feature Usage][FeatureUsage]
