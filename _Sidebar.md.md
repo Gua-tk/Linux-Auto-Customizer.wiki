@@ -1,8 +1,14 @@
 # TOC
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Home][Home]
+* [Getting Started][GettingStarted]
+* [Glossary][Glossary]
+* [Project Structure][ProjectStructure]
+* [Usage][Usage]
+  - [Feature Usage][FeatureUsage]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Home]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki
+[GettingStarted]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Getting-started
+[Glossary]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Glossary
+[ProjectStructure]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Project-structure
+[Usage]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Usage
+[FeatureUsage]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Feature-usage
