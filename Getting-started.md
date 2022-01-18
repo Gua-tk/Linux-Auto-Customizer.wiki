@@ -5,11 +5,27 @@ Clone the repository:
 git clone http://github.com/AleixMT/Linux-Auto-Customizer
 ```
 
-You can either download a `.zip` file containing the repository from github clicking <a href="https://github.com/AleixMT/Linux-Auto-Customizer/archive/master.zip">here</a>.</p>
+Or download it from <a href="https://github.com/AleixMT/Linux-Auto-Customizer/archive/master.zip">here</a>.</p> Thebn, decompress the zip file.
 
-<p> Navigate to folder and to run installations use:</p>
-<code>bash install.sh any_program</code> 
+Now navigate into the repository folder:
+```
+cd Linux-Auto-Customizer
+```
 
-<code> sudo bash uninstall.sh program_to_uninstall </code>
+You may start using the Customizer to install or uninstall features:
+```
+bash src/core/install.sh FEATURE_NAME  # To install
+bash src/core/uninstall.sh FEATURE_NAME  # To uninstall
+```
 
-<p> is used to delete it from your system. ☕</p>
+You can install the customizer binaries so you can access the installation script globally:
+
+```
+bash src/core/install.sh customizer  # To install customizer installation scripts
+```
+
+Now you can call the script from any point of your system without navigating to the repository folder:
+```
+customizer-install FEATURE_NAME
+customizer-uninstall FEATURE_NAME
+```
