@@ -47,3 +47,10 @@ You can scape copy mode by pressing `q`
 #### Mouse mode on usage
 Axel (?)
 
+## Window management
+
+## Session management
+
+## Pane management
+
+## Copy-mode
