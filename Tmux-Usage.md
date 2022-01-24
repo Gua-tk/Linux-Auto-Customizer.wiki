@@ -47,9 +47,12 @@ You can scape copy mode by pressing `q`
 #### Mouse mode on usage
 Axel (?)
 
-## Window management
 
 ## Session management
+
+## Window management
+* `tns`: Creates and attaches to as many sessions as arguments supplied, which will be the names for these sessions. 
+
 
 ## Pane management
 
