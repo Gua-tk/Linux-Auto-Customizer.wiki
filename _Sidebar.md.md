@@ -5,7 +5,7 @@
 * [Project Structure][ProjectStructure]
 * [Usage][Usage]
   - [Feature Usage][FeatureUsage]
-  - [Tmux usage]
+  - [Tmux usage][TmuxUsage]
 [Home]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki
 [GettingStarted]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Getting-started
 [Glossary]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Glossary
