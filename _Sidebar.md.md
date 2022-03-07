@@ -6,6 +6,7 @@
 * [Usage][Usage]
   - [Feature Usage][FeatureUsage]
   - [Tmux Usage][TmuxUsage]
+* [Recommended Installations][RecommendedInstallations]
 
 [Home]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki
 [GettingStarted]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Getting-started
@@ -14,3 +15,4 @@
 [Usage]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Usage
 [FeatureUsage]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Feature-usage
 [TmuxUsage]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Tmux-Usage
+[RecommendedInstallations]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Recommended-installations
