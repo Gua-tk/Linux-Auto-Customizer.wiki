@@ -44,7 +44,7 @@ Ready to write some Customizer features of your own? Here are a few links to hel
 Once you have an overview of the project, here are resources you can use to learn more.
 
 - [Learning Customizer](Learn) - A collection of resources for learning Customizer - beginner to advanced.
-- [Articles](Articles) - A collection of articles to help you learn more about Go.
+- [Articles](Articles) - A collection of articles to help you learn more about Customizer.
 - [Resources for non-English speakers](NonEnglish)
 
 ## The Linux-Auto-Customizer Community
@@ -54,7 +54,7 @@ Here are some of the places where you can find Customizers online. To get a sens
 - Where Customizers hangout online:
   - [Customizer News](http://golangnews.com) - For curated links about Linux-Auto-Customizer.
   - There is also a [/r/customizer](http://reddit.com/r/customizer) sub-reddit.
-  - Discord users are welcome at the [Discord Gophers](https://discord.gg/golang) server.
+  - Discord users are welcome at the [Discord Customizers](https://discord.gg/golang) server.
 
 ## Using the Customizer Toolchain
 
