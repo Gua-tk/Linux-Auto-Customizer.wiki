@@ -45,7 +45,7 @@ Here are some of the places where you can find Customizers online. To get a sens
 - Where Customizers hangout online:
   - [Customizer Webpage](https://autocustomizer.github.io/) - Web about Linux-Auto-Customizer.
   - There is also a [/r/customizer](http://reddit.com/r/customizer) sub-reddit.
-  - Discord users are welcome at the [Discord Customizers](https://discord.gg/golang) server.
+  - Discord users are welcome at the [Discord Customizers](https://discord.gg/mkSCFKSS4t) server.
 
 ## Contributing to the Linux-Auto-Customizer Project
 
