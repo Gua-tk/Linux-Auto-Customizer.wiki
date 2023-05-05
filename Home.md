@@ -1,4 +1,6 @@
-Welcome to the Linux-Auto-Customizer wiki, a collection of information about the project! 
+Welcome to the Linux-Auto-Customizer wiki, a collection of information about the project!
+
+Linux-Auto-Customizer is a bash script project that automates the installation and uninstallation of a batch of preset features in most Linux environments. These features include GNU software, programming languages, IDEs, text editors, media players, games, Internet applications, file templates, wallpapers, environment aliases, environment functions, and terminal personalization. The goal of the project is to make it easy to add and maintain our favorite features, and to ease their installation and uninstallation. This project is useful for Linux developers and users alike, and is completely unattended, allowing you to specify via arguments the features you want installed. The main features are install/uninstall, and the project is highly reliable and efficient. Contributions are welcome through pull requests and issue creation.
 
 ## Questions about Customizer
 
