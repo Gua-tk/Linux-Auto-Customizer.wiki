@@ -31,6 +31,7 @@ Please do not ask questions by editing or creating a wiki page.  Any such change
 Once you have an overview of the project, here are resources you can use to learn more.
 
 - [Learning Customizer](Learn) - A collection of resources for learning Customizer - beginner to advanced.
+- [Usage](https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Usage) - How to use Customizer.
 - [Articles](Articles) - A collection of articles to help you learn more about Customizer.
 - [Resources for non-English speakers](NonEnglish)
 
