@@ -4,8 +4,6 @@ Welcome to the Linux-Auto-Customizer wiki, a collection of information about the
 
 See [Questions](Questions).
 
-Please do not ask questions by editing or creating a wiki page.  Any such changes will be silently reverted.
-
 ## Contributing
 
 - Please read [CONTRIBUTING.md](https://github.com/AleixMT/Linux-Auto-Customizer/blob/master/CONTRIBUTING.md) for more details about our code of conduct, and the process for submitting pull requests. 
