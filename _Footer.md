@@ -1,1 +1,3 @@
-This is a custom **footer**.
+**Best regards, and happy coding** :)
+
+\- *The Linux-Auto-Customizer Team*
