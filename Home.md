@@ -8,6 +8,7 @@ Please do not ask questions by editing or creating a wiki page.  Any such change
 
 ## Contributing
 
+- Please read [CONTRIBUTING.md](https://github.com/AleixMT/Linux-Auto-Customizer/blob/master/CONTRIBUTING.md) for more details about our code of conduct, and the process for submitting pull requests. 
 - This wiki is open to editing by any member of the Linux-Auto-Customizer community with a GitHub account.
 - If you would like to add a new page, please first open an issue in the [Customizer issue tracker](https://github.com/AleixMT/Linux-Auto-Customizer/issues) with the prefix 'wiki' to propose the addition. Clearly state why the content does not fit into any of the existing pages.
 - Because renaming of pages in the wiki can break external links, please open an issue before renaming or removing any wiki page.
@@ -25,8 +26,7 @@ Please do not ask questions by editing or creating a wiki page.  Any such change
 
 ## Getting started with Linux-Auto-Customizer
 
-- [The Linux-Auto-Customizer Tour](https://go.dev/tour/) is the best place to start.
-- [Effective Customizer](https://go.dev/doc/effective_go) will help you learn how to write idiomatic Go code.
+- See [Getting Started](https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Getting-started).
 
 ## Working with Customizer
 
@@ -44,7 +44,7 @@ Ready to write some Customizer features of your own? Here are a few links to hel
 Once you have an overview of the project, here are resources you can use to learn more.
 
 - [Learning Customizer](Learn) - A collection of resources for learning Customizer - beginner to advanced.
-- [Articles](Articles) - A collection of articles to help you learn more about Customizer.
+- [Articles](Articles) - A collection of articles to help you learn more about Go.
 - [Resources for non-English speakers](NonEnglish)
 
 ## The Linux-Auto-Customizer Community
@@ -54,7 +54,7 @@ Here are some of the places where you can find Customizers online. To get a sens
 - Where Customizers hangout online:
   - [Customizer News](http://golangnews.com) - For curated links about Linux-Auto-Customizer.
   - There is also a [/r/customizer](http://reddit.com/r/customizer) sub-reddit.
-  - Discord users are welcome at the [Discord Customizers](https://discord.gg/golang) server.
+  - Discord users are welcome at the [Discord Gophers](https://discord.gg/golang) server.
 
 ## Using the Customizer Toolchain
 
@@ -83,4 +83,4 @@ Here are some of the places where you can find Customizers online. To get a sens
 
 Notes:
 
-- Please refrain from changing the title of the wiki pages, as some of them might be linked to from [golang.org](https://golang.org) or other websites
+- Please refrain from changing the title of the wiki pages, as some of them might be linked to from [autocustomizer webpage](https://autocustomizer.github.io/) or other websites
