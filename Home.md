@@ -31,6 +31,7 @@ Once you have an overview of the project, here are resources you can use to lear
 - [Learning Customizer](Learn) - A collection of resources for learning Customizer - beginner to advanced.
 - [Usage](https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Usage) - How to use Customizer.
 - [Recommended features](https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Recommended-installations) - List of recommended features to be installed.
+- [Access to source code](https://github.com/AleixMT/Linux-Auto-Customizer/tree/develop) - the source code of the project.
 - [Articles](Articles) - A collection of articles to help you learn more about Customizer.
 - [Resources for non-English speakers](NonEnglish)
 
