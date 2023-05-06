@@ -41,7 +41,7 @@ Once you have an overview of the project, here are resources you can use to lear
 
 ## The Linux-Auto-Customizer Community
 
-Here are some of the places where you can find Customizers online. To get a sense of what it means to be a member of the Linux-Auto-Customizer community, read [Axel Fernández's Linux-Auto-Customizer article](https://medium.com/@dgryski/the-go-community-f0d00e3a19e) or [Axel Fernández's Linux-Auto-Customizer article (for developers)](https://www.youtube.com/watch?v=0ht89TxZZnk).
+Here are some of the places where you can find Customizers online.
 
 - Where Customizers hangout online:
   - [Customizer Webpage](https://autocustomizer.github.io/) - Web about Linux-Auto-Customizer.
