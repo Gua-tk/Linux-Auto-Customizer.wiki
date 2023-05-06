@@ -51,7 +51,6 @@ Here are some of the places where you can find Customizers online.
 ## Contributing to the Linux-Auto-Customizer Project
 
 - Start by reading the [Linux-Auto-Customizer Contribution Guidelines](https://github.com/AleixMT/Linux-Auto-Customizer/blob/master/CONTRIBUTING.md)
-- Linux-Auto-Customizer releases happen at ~6-month intervals.
 - The Linux-Auto-Customizer project requires that all code be reviewed before it is submitted.
 - Issues
   - Bug reports and feature requests should be filed using the [GitHub issue tracker](https://github.com/AleixMT/Linux-Auto-Customizer/issues)
