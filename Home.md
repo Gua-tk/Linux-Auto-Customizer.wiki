@@ -24,6 +24,7 @@ See [Questions](Questions).
 
 ## Getting started with Linux-Auto-Customizer
 
+- See [Introduction](https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Introduction)
 - See [Getting Started](https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Getting-started).
 
 ## Learning more about Linux-Auto-Customizer
