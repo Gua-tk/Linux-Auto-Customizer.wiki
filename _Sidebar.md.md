@@ -1,5 +1,6 @@
 # TOC
 * [Home][Home]
+* [Introduction][Introduction]
 * [Glossary][Glossary]
 * [Getting Started][GettingStarted]
 * [Project Structure][ProjectStructure]
@@ -9,6 +10,7 @@
 * [Recommended Installations][RecommendedInstallations]
 
 [Home]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki
+[Introduction]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Introduction
 [GettingStarted]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Getting-started
 [Glossary]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Glossary
 [ProjectStructure]: https://github.com/AleixMT/Linux-Auto-Customizer/wiki/Project-structure
